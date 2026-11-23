@@ -87,9 +87,10 @@ const gtmId = noAnalytics ? null : import.meta.env.PUBLIC_GTM_ID;
           height="0" width="0" style="display:none;visibility:hidden"></iframe>
       </noscript>
     )}
+    <a href="#main-content" class="skip-link">Skip to content</a>
     <BackgroundGlows />
     <Navigation />
-    <main>
+    <main id="main-content" tabindex="-1">
       <slot />
     </main>
     <Footer />

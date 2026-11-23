@@ -21,17 +21,38 @@
   };
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // 2. Mouse Glow Effect
-  document.addEventListener('mousemove', (e) => {
-    if (!mouseGlow) return;
-    mouseGlow.style.opacity = '1';
-    mouseGlow.style.left = e.clientX + 'px';
-    mouseGlow.style.top = e.clientY + 'px';
-  });
+  // 2. Mouse Glow Effect (desktop fine pointers only, GPU-composited, respects reduced motion)
+  const allowGlow =
+    window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  document.addEventListener('mouseleave', () => {
-    if (mouseGlow) mouseGlow.style.opacity = '0';
-  });
+  if (allowGlow) {
+    let rafId = 0;
+    let lastX = -999;
+    let lastY = -999;
+
+    document.addEventListener(
+      'mousemove',
+      (e) => {
+        if (!mouseGlow) return;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        if (!rafId) {
+          rafId = requestAnimationFrame(() => {
+            rafId = 0;
+            if (!mouseGlow) return;
+            mouseGlow.style.opacity = '1';
+            mouseGlow.style.transform = `translate3d(${lastX - 200}px, ${lastY - 200}px, 0)`;
+          });
+        }
+      },
+      { passive: true },
+    );
+
+    document.addEventListener('mouseleave', () => {
+      if (mouseGlow) mouseGlow.style.opacity = '0';
+    });
+  }
 
   document.addEventListener('astro:page-load', () => {
     nav = document.querySelector('.glass-nav');

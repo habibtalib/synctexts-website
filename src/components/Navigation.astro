@@ -38,7 +38,11 @@ function isActive(linkHref: string): boolean {
     <div class="nav-links-desktop">
       {navLinks.map((link) => (
         <Fragment>
-          <a href={link.href} class:list={[{ active: isActive(link.href) }]}>
+          <a
+            href={link.href}
+            class:list={[{ active: isActive(link.href) }]}
+            aria-current={isActive(link.href) ? 'page' : undefined}
+          >
             {link.label}
           </a>
           {link.href === '/' && (
@@ -92,7 +96,11 @@ function isActive(linkHref: string): boolean {
 <div class="mobile-sidebar" id="mobile-sidebar" aria-hidden="true" inert>
   {navLinks.map((link) => (
     <Fragment>
-      <a href={link.href} class:list={['sidebar-link', { active: isActive(link.href) }]}>
+      <a
+        href={link.href}
+        class:list={['sidebar-link', { active: isActive(link.href) }]}
+        aria-current={isActive(link.href) ? 'page' : undefined}
+      >
         {link.label}
       </a>
       {link.href === '/' && (
