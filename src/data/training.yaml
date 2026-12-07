@@ -15,10 +15,10 @@
 - id: "nres-dotnet-coaching"
   title: ".NET Development Coaching"
   client: "NRES"
-  description: "Seven-day hands-on coaching engagement for developers at the Ministry of Natural Resources & Environmental Sustainability — guided, project-based upskilling in .NET on the team's real systems."
+  description: "Fifteen-day hands-on coaching engagement for developers at the Ministry of Natural Resources & Environmental Sustainability — guided, project-based upskilling in .NET on the team's real systems."
   date: "2026-07-23"
-  endDate: "2026-07-31"
-  duration: "7 days"
+  approx: true
+  duration: "15 days, Jul–Sep"
   venue: "BPM Training Room, Kompleks F, Putrajaya"
   tags: [".NET", "C#", "Coaching"]
   order: 1
@@ -106,3 +106,59 @@
   description: "Practical workshop on creating videos with Google's Veo 3 — prompt techniques and production workflows, making AI video tools accessible to the disabled persons' community."
   tags: ["Veo 3", "AI Video", "Generative AI"]
   order: 10
+
+- id: "pgn-mygdi-tot"
+  title: "MyGDI Explorer 2.0 Maintenance (Training of Trainers)"
+  client: "PGN"
+  description: "Two-day training of trainers for the National Geospatial Centre's ICT unit — usage analytics, local setup, code changes and safe deployment."
+  date: "2026-11-23"
+  endDate: "2026-11-24"
+  duration: "2 days"
+  venue: "Menara PETRA"
+  tags: ["Laravel", "React", "Maintenance"]
+  order: 0
+
+- id: "pgn-javascript"
+  title: "JavaScript Programming"
+  client: "PGN"
+  description: "Five-day modern JavaScript course for the National Geospatial Centre, built around web maps, GeoJSON and API integration."
+  date: "2026-09-28"
+  endDate: "2026-10-02"
+  duration: "5 days"
+  venue: "KBS Training Room, Level 14"
+  tags: ["JavaScript", "GeoJSON", "Web Maps"]
+  order: 0
+
+- id: "suk-kedah-laravel-api"
+  title: "Laravel REST API"
+  client: "SUK Kedah"
+  description: "Five-day course for the Kedah State Secretariat — REST design, validation, API security, performance and service-layer structure."
+  date: "2026-06-01"
+  approx: true
+  duration: "5 days"
+  tags: ["Laravel", "REST API"]
+  order: 6
+
+- id: "kkm-codeigniter"
+  title: "CodeIgniter Application Development Coaching"
+  client: "KKM"
+  description: "Ten-day coaching for the Ministry of Health in 2026 — participants built a working CodeIgniter 4 system with applications, approvals, reports and statistics."
+  duration: "10 days"
+  tags: ["CodeIgniter", "PHP", "Coaching"]
+  order: 1
+
+- id: "kkm-laravel-iba"
+  title: "Laravel Coaching: i-BA Portal"
+  client: "KKM"
+  description: "Fifteen-day coaching for the Ministry of Health's accounts division in 2026 — building the i-BA portal in Laravel with AI-assisted development."
+  duration: "15 days"
+  tags: ["Laravel", "Claude Code", "Coaching"]
+  order: 2
+
+- id: "jpj-jmeter"
+  title: "Apache JMeter Performance Testing"
+  client: "JPJ"
+  description: "Three-day performance-testing course for the Road Transport Department in 2026 — load test design, correlation, assertions and reporting."
+  duration: "3 days"
+  tags: ["JMeter", "Performance Testing"]
+  order: 3

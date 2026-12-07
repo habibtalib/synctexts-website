@@ -25,11 +25,11 @@ function rangeLabel(start?: Date, end?: Date, approx = false): string {
 const monthLabel = (d: Date) =>
   d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }).toUpperCase();
 
-// Group sessions into month buckets (undated entries fall into "Earlier")
+// Group sessions into month buckets (undated entries fall into "Other courses")
 type Session = (typeof sessions)[number];
 const groups: { label: string; items: Session[] }[] = [];
 for (const s of sessions) {
-  const label = s.data.date ? monthLabel(s.data.date) : 'EARLIER';
+  const label = s.data.date ? monthLabel(s.data.date) : 'OTHER COURSES';
   const last = groups[groups.length - 1];
   if (last && last.label === label) last.items.push(s);
   else groups.push({ label, items: [s] });

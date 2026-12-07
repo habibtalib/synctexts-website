@@ -263,3 +263,65 @@
   screenshots:
     - "/images/portfolio/noir.png"
   caseStudySlug: "noir"
+
+- slug: "imigresen-attendance"
+  title: "Biometric Attendance — Imigresen Selangor"
+  description: "Web-based staff attendance for the Immigration Department of Malaysia, Selangor, with biometric terminals, exception approvals, and daily and monthly reports."
+  techTags:
+    - "ASP.NET Core"
+    - "MySQL"
+    - "Docker"
+  cover: "/images/portfolio/imigresen.png"
+  screenshots:
+    - "/images/portfolio/imigresen.png"
+  caseStudySlug: "imigresen-attendance"
+
+- slug: "ppj-eforms"
+  title: "Library e-Forms — Perbadanan Putrajaya"
+  description: "Electronic forms for the Perbadanan Putrajaya library — membership registration and renewal, room booking, lost-material forms, and online payment."
+  techTags:
+    - "Java"
+    - "Spring Boot"
+    - "Thymeleaf"
+    - "MySQL"
+  cover: "/images/portfolio/ppj-eforms.png"
+  screenshots:
+    - "/images/portfolio/ppj-eforms.png"
+  caseStudySlug: "ppj-eforms"
+
+- slug: "balai-seni"
+  title: "Collection Wall — Balai Seni Negara"
+  description: "Interactive touch-wall application and content management system that lets visitors to the National Art Gallery browse, search and zoom into the national collection."
+  techTags:
+    - "Electron"
+    - "Laravel"
+    - "FilamentPHP"
+    - "React"
+  cover: "/images/portfolio/balai-seni.png"
+  screenshots:
+    - "/images/portfolio/balai-seni.png"
+  caseStudySlug: "balai-seni"
+
+- slug: "zakatanda"
+  title: "Zakat Anda — Multi-State Zakat Platform"
+  description: "Multi-state zakat platform where users choose their state, calculate zakat under that state's rules, and pay online."
+  techTags:
+    - "Laravel"
+    - "Livewire"
+    - "FilamentPHP"
+    - "CHIP"
+  cover: "/images/portfolio/zakatanda.png"
+  screenshots:
+    - "/images/portfolio/zakatanda.png"
+  caseStudySlug: "zakatanda"
+
+- slug: "besla"
+  title: "Besla — Express Bus Platform"
+  description: "Central bus management and booking platform for Malaysian express buses, connecting operators, passengers, ticket partners and drivers."
+  techTags:
+    - "Web / PWA"
+    - "Partner API"
+  cover: "/images/portfolio/besla.png"
+  screenshots:
+    - "/images/portfolio/besla.png"
+  caseStudySlug: "besla"
