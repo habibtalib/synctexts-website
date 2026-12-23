@@ -31,6 +31,17 @@ const products = [
     points: ['JavaScript, Node.js, Laravel, .NET', 'Power BI and JMeter', 'Bahasa Malaysia first'],
     delay: '0.3s',
   },
+  {
+    href: 'https://idms.my',
+    external: true,
+    icon: '\u{1F6E0}\u{FE0F}',
+    name: 'IDMS',
+    tag: 'Pilot',
+    tagFirst: false,
+    description: 'Inspection data management for plant assets: inspection records, findings, reviews and integrity reports in one workspace.',
+    points: ['Asset register and inspection history', 'Review and approval workflow', 'Microsoft 365 sign-in'],
+    delay: '0.4s',
+  },
 ];
 ---
 
@@ -40,7 +51,7 @@ const products = [
     <p>Beyond client projects, we build and run our own platforms.</p>
   </div>
 
-  <div class="product-grid">
+  <div class="product-grid product-grid--2">
     {products.map((p) => (
       <a
         href={p.href}
