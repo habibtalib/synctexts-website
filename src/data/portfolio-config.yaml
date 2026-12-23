@@ -46,6 +46,21 @@
     - "/images/portfolio/iluvquran.png"
   caseStudySlug: "iluvquran"
 
+- slug: "idms"
+  title: "Integrity IDMS — Asset Inspection Data Management"
+  description: "Inspection data management system for the PETRONAS LNG Complex (MLNG), Bintulu — photo-based findings, NDT and repair tracking, turnaround campaigns, and a full inspection history for each asset. Currently in pilot."
+  techTags:
+    - "Laravel 12"
+    - "Inertia"
+    - "React 19"
+    - "FilamentPHP 4"
+    - "PostgreSQL"
+    - "AWS"
+  cover: "/images/portfolio/idms.png"
+  screenshots:
+    - "/images/portfolio/idms.png"
+  caseStudySlug: "idms"
+
 - slug: "pinjamnow"
   title: "PinjamNow — Personal Financing Website"
   description: "Bilingual website for the PinjamNow personal-financing brand, with product pages and a multi-step loan application that submits straight into the CLMS lending platform."
